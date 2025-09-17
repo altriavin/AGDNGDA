@@ -19,4 +19,4 @@ The dataset can be found at <https://dgidb.org/>. Preprocessed data are availabl
 ## Usage
 
 ```bash
-nohup python main.py --dataset aminer --gnn ApeGNN_HT --pool sum --Ks '[20, 50]' --step 1 --runs 1 --e 1e-7 --gpu_id 1 > ./logs/aminer/ApeGNN_HT.log 2>&1 &
+python main.py
